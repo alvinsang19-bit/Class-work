@@ -1,0 +1,5 @@
+student_name,student_id,ai(python),networking,basi_electronics,gender,total_marks,average_marks,grade
+Alvin,101,85,80,69,Male,234,78.0,B
+Bob,102,70,85,65,Male,220,73.33333333333333,B
+Harry,103,60,77,70,Male,207,69.0,C
+Sang,104,55,65,89,Male,209,69.66666666666667,C
